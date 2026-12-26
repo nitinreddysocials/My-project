@@ -6,3 +6,11 @@ raw-videos/*
 !raw-videos/README.md
 exports/*
 !exports/README.md
+
+# free-voice skill: never commit secrets or generated media
+.claude/skills/free-voice/key.txt
+.claude/skills/free-voice/usage.json
+.claude/skills/free-voice/previews/
+.claude/skills/free-voice/board.json
+.claude/skills/free-voice/voices.html
+*.wav
